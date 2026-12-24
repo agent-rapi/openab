@@ -1233,6 +1233,7 @@ pub async fn run_gateway_adapter(
                                             conv_id.as_ref(),
                                             &sender_id,
                                         );
+                                        // TODO: implement gateway multibot detection
                                         let buf_msg = crate::dispatch::BufferedMessage::new(
                                             sender_json,
                                             sender_name,
